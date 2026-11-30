@@ -13,7 +13,7 @@ export default function Home() {
         <div className="order-2 md:order-1">
 
           <p className="text-purple-700 font-semibold tracking-widest uppercase mb-4">
-            Hello, Welcome to my portfolio
+            Hello, Welcome to my portfolio!
           </p>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
